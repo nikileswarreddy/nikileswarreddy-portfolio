@@ -1,4 +1,4 @@
-
+// Navbar component - handles website navigation
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 
